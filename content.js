@@ -33,10 +33,10 @@ window.SITE = {
     statsTitle: "career_overview",
     statsRight: "BIVA · Dec 2025 to present",
     stats: [
-      { value: "5 KPIs", label: "tracked daily by management: Net Sales, Stock Movement, Fill Rate, Lead Time, Inventory Variance" },
+      { value: "15+", label: "dashboards, reports, and analytics agents delivered" },
+      { value: "30+", label: "business users reading and acting on them" },
       { value: "3", label: "D2C sources unified: Browntape, Zwing, ERP" },
-      { value: "2 / wk", label: "client calls, plus on-site visits" },
-      { value: "8.27", label: "CGPA, B.Tech in Electronics and Communication" }
+      { value: "5+", label: "freshers led, with work assigned and quality-checked" }
     ]
   },
 
@@ -86,18 +86,14 @@ window.SITE = {
         when: "Dec 2025 to present",
         company: "BIVA · Hyderabad, India",
         points: [
-          "Analyze enterprise-scale retail, warehouse, and procurement data from Ginesys ERP to identify sales trends, inventory anomalies, and vendor-efficiency risks for leadership.",
+          "Built 15+ dashboards, reports, and analytics agents on the Biva platform using Python, SQL views, and HTML, with clear visualizations that 30+ business users can read and act on; architect metric groups for self-serve BI and forecasting.",
           "Write and optimize SQL and Trino queries that power dashboards tracking Net Sales, Stock Movement, Fill Rate, Lead Time, and Inventory Variance, used daily by management.",
           "Design and build a D2C performance analytics framework that integrates Browntape, Zwing, and ERP data through connectors, using dimensional models and ETL pipelines to unify omnichannel data.",
           "Build automated Python data-validation pipelines to improve data accuracy and reduce manual reconciliation effort.",
-          "Build and iterate analytics agents on the Biva platform using Python and SQL views, delivering stock, vendor, and sales insights to business users.",
-          "Design clear visualizations for reports, dashboards, and agents, and develop interactive HTML dashboards that business users can read and act on; architect metric groups for self-serve BI and forecasting.",
-          "Understand business scenarios end to end, and raise new requirements and platform changes with the development team so reports, dashboards, and agents match what the client needs.",
-          "Visit the RSB Retail India Limited head office, warehouse, and off-site locations to meet business users in person, gather requirements, and map their operational needs to dashboards and KPIs.",
-          "Deliver live demos of dashboards and agents to client stakeholders, capturing feedback for the next iteration, and act as a key point of contact on twice-weekly client calls.",
-          "Troubleshoot client-reported data and dashboard issues, perform root-cause analysis in SQL, and deliver fixes that restore report accuracy and client trust.",
-          "Reconcile data discrepancies between reports and source systems and communicate findings and resolutions clearly to business teams.",
-          "Lead a team of freshers: assign tasks, set priorities and deadlines, perform quality checks on their SQL, dashboards, and data outputs before delivery, and give feedback to improve their work."
+          "Analyze enterprise-scale retail, warehouse, and procurement data from Ginesys ERP to identify sales trends, inventory anomalies, and vendor-efficiency risks for leadership.",
+          "Work directly with RSB Retail India Limited: gather requirements through client meetings and visits to the head office, warehouse, and off-site locations, deliver live demos, and act as key contact on twice-weekly calls; raise new requirements and platform changes with developers so solutions match what the client needs.",
+          "Troubleshoot client-reported data and dashboard issues, perform root-cause analysis in SQL, and reconcile discrepancies between reports and source systems, delivering fixes that restore accuracy and client trust.",
+          "Lead a team of 5+ freshers: assign tasks and deadlines, quality-check their SQL, dashboards, and outputs before delivery, and give feedback to improve their work."
         ]
       }
     ]
