@@ -35,8 +35,7 @@ window.SITE = {
     stats: [
       { value: "15+", label: "dashboards, reports, and analytics agents delivered" },
       { value: "30+", label: "business users reading and acting on them" },
-      { value: "3", label: "D2C sources unified: Browntape, Zwing, ERP" },
-      { value: "5+", label: "freshers led, with work assigned and quality-checked" }
+      { value: "3", label: "D2C sources unified: Browntape, Zwing, ERP" }
     ]
   },
 
