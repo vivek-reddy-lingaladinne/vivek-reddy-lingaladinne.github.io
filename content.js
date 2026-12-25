@@ -25,7 +25,7 @@ window.SITE = {
   // ---------------- Top section ----------------
   hero: {
     eyebrow: "Data Analyst · Hyderabad",
-    headline: "Retail data, turned into **decisions.**",   // the **word** is shown in amber
+    headline: "Raw data, turned into **decisions.**",   // the **word** is shown in amber
     intro: "**Vivek Reddy Lingaladinne.** I work out the business scenario first, ask the developers about new requirements and platform changes, write the SQL, and turn the results into clear reports, dashboards, and agents. Retail, warehouse, and procurement data are my daily work.",
     primaryButton: { label: "View experience →", href: "#experience" },
     secondaryButton: { label: "Get in touch", href: "#contact" },
